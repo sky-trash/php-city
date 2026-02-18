@@ -20,9 +20,9 @@
         <div class="card" style="width: 18rem;">
             <div class="card-body">
                 <h5 class="card-title">ФИО</h5>
-                <h6 class="card-title"><?= $_SESSION["user"]["id"] ?></h6>
-                <h5 class="card-title">ЛОГИН</h5>
                 <h6 class="card-title"><?= $_SESSION["user"]["FIO"] ?></h6>
+                <h5 class="card-title">ЛОГИН</h5>
+                <h6 class="card-title"><?= $_SESSION["user"]["login"] ?></h6>
                 <a href="/request.php" class="btn btn-primary mt-2">Добавить заявку</a>
             </div>
         </div>
